@@ -30,5 +30,6 @@ def chat_with_agent(thread_id: str, message: str) -> str:
         return "The agent returned an unexpected response."
     
 
-response = chat_with_agent(wa_number, 'Hi')
-print(response)
+if __name__ == "__main__":
+    response = chat_with_agent(wa_number, 'Hi')
+    print(response)
